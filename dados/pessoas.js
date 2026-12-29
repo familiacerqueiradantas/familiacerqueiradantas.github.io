@@ -29,6 +29,7 @@ const PESSOAS = [
     nome: "Eduarda Dantas Vieira",
     nascimento: "1998-05-03",
     naturalidade: "Fornelos",
+    foto: "fotos/eduarda.jpg",
     pais: ["maria-de-fatima"],
   },
 
@@ -40,6 +41,7 @@ const PESSOAS = [
     naturalidade: "Moreira",
     relacao: "Casada com Fernando Miguel Ferreira Vieira †",
     nota: "Casaram em 11/1997",
+    foto: "fotos/maria-de-fatima.jpg",
     pais: ["antonio-fiuza", "custodia"],
   },
   {
@@ -48,6 +50,7 @@ const PESSOAS = [
     nascimento: "1980-03-26",
     relacao: "Casado com Patrícia",
     nota: "Padrinho da Eduarda",
+    foto: "fotos/alfredo.jpg",
     pais: ["antonio-fiuza", "custodia"],
   },
   { id: "pedro-dantas", nome: "Pedro Dantas", nascimento: "--02-14", pais: ["alfredo"] },
@@ -56,6 +59,7 @@ const PESSOAS = [
     id: "antonio-cerqueira",
     nome: "António Cerqueira Dantas",
     nascimento: "1984-02-27",
+    foto: "fotos/antonio-cerqueira.jpg",
     pais: ["antonio-fiuza", "custodia"],
   },
 
@@ -65,6 +69,7 @@ const PESSOAS = [
     nome: "António Fiúza Dantas",
     nascimento: "1951-03-20",
     relacao: "Casado com Custódia Franco Cerqueira Dantas",
+    foto: "fotos/antonio-fiuza.jpg",
     pais: ["miguel-pereira-dantas", "maria-teresa-fiuza"],
   },
   {
@@ -72,6 +77,7 @@ const PESSOAS = [
     nome: "Custódia Franco Cerqueira Dantas",
     nascimento: "1957-07-17",
     relacao: "Casada com António Fiúza Dantas",
+    foto: "fotos/custodia.jpg",
     pais: ["anibal-cerqueira", "mae-custodia"],
   },
 
